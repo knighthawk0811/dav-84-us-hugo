@@ -21,7 +21,7 @@ Time - Location
 - {{< newtab url="https://maps.app.goo.gl/Xvptm5WbysoJrNYZ8" >}}European Chalet{{< /newtab >}}
 - {{< newtab url="https://maps.app.goo.gl/Xvptm5WbysoJrNYZ8" >}}5445 S Harlem Ave, Chicago, IL 60638{{< /newtab >}}
 
-A brief meeting will be held followed by a wonderfull eventing of food, fun, and friends.
+A brief meeting will be held followed by a wonderful evening of food, fun, and friends.
 
 **Don't forget the RAFFLES**
 
