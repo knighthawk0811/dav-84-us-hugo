@@ -83,8 +83,6 @@ theme = 'beautifulhugo'
     url = "page/resources/"
     weight = 6
 
-    
-
 [[menu.main]]
     name = "Subscribe"
     url = "/subscribe"
